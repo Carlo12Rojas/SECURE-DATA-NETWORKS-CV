@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio | Carlo</title>
+    <style>
+        /* Estilos generales para darle un aspecto limpio y moderno */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* Barra de navegación */
+        nav {
+            background-color: #2c3e50;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        nav ul li a:hover {
+            background-color: #1a252f;
+            border-radius: 4px;
+        }
+
+        /* Secciones de la página */
+        section {
+            padding: 100px 20px 50px;
+            min-height: 80vh;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        h1, h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+
+        /* Estilo para la tabla del horario */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+
+        /* Estilo para el CV */
+        .cv-item {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        /* Estilo para centrar imágenes */
+        .img-centrada {
+            display: block;
+            margin: 0 auto 20px auto;
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        /* Estilo para el botón de descarga */
+        .btn-descarga {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            transition: background 0.3s;
+            text-align: center;
+        }
+        .btn-descarga:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Home</a></li>
+            <li><a href="#informacion">Personal Info</a></li>
+            <li><a href="#horario">Schedule</a></li>
+            <li><a href="#cv">CV</a></li>
+        </ul>
+    </nav>
+
+    <section id="inicio">
+        <h2>Secure Data Networks</h2>
+        <img src="REDES.jpeg" alt="Welcome Image" class="img-centrada">
+        <p style="text-align: center; font-weight: bold; font-size: 1.2em;">Carlo Emir Rojas Cruz</p>
+    </section>
+
+    <section id="informacion">
+        <h2>Personal Information</h2>
+        
+        <img src="carlo.png" alt="Photo of Carlo" class="img-centrada" style="max-width: 250px; border-radius: 50%;">
+
+        <p><strong>Name:</strong> Carlo Emir Rojas Cruz</p>
+        <p>I am a Computer Engineering student, currently 21 years old, and close to finishing my degree (approximately 1 year left). It has been a long, difficult, and tiring journey, but undoubtedly a great learning experience.</p>
+        
+        <p><strong>Hobbies</strong></p>
+        <p>Soccer: I used to play it before, but I don't have time to back to practice it. However, it was something I enjoyed a lot. Now, I only watch it on TV, supporting my favorite team, "América" from Mexico.</p>
+        <p>Playing video games: Even though it's something I don't do as frequently anymore, playing from time to time allows me to clear my mind and enjoy my free time.</p>
+        <p>Watching movies: This is what I constantly do at home. I always put on a movie, and even if I can't always sit down to fully enjoy it, I really like watching TV.</p>
+    </section>
+
+    <section id="horario">
+        <h2>Personal Schedule</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Monday</th>
+                    <th>Tuesday</th>
+                    <th>Wednesday</th>
+                    <th>Thursday</th>
+                    <th>Friday</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>08:00 - 11:00</td>
+                    <td>Work</td>
+                    <td>Work</td>
+                    <td>Work</td>
+                    <td>Work</td>
+                    <td>Work</td>
+                </tr>
+                <tr>
+                    <td>11:00 - 13:00</td>
+                    <td>Microcomputers Lab</td>
+                    <td>Social Service (PC Puma FI)</td>
+                    <td>Social Service (PC Puma FI)</td>
+                    <td>Social Service (PC Puma FI)</td>
+                    <td>Social Service (PC Puma FI)</td>
+                </tr>
+                <tr>
+                    <td>13:00 - 15:00</td>
+                    <td>Social Service (PC Puma FI)</td>
+                    <td>Social Service (PC Puma FI)</td>
+                    <td>Social Service (PC Puma FI)</td>
+                    <td>Social Service (PC Puma FI)</td>
+                    <td>Social Service (PC Puma FI)</td>
+                </tr>
+                <tr>
+                    <td>15:00 - 17:00</td>
+                    <td>Microcomputers</td>
+                    <td>Economic Analysis</td>
+                    <td>Microcomputers</td>
+                    <td>Databases Lab</td>
+                    <td>Free</td>
+                </tr>
+                <tr>
+                    <td>17:00 - 19:00</td>
+                    <td>Free</td>
+                    <td>Databases</td>
+                    <td>Databases</td>
+                    <td>Databases</td>
+                    <td>Free</td>
+                </tr>
+                <tr>
+                    <td>19:00 - 21:00</td>
+                    <td>Data Networks</td>
+                    <td>Data Networks</td>
+                    <td>Data Networks Lab</td>
+                    <td>Data Networks</td>
+                    <td>Free</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="cv">
+        <h2>CV</h2>
+        
+        <a href="CV_E.pdf" download="CV_Carlo_Emir_Rojas.pdf" class="btn-descarga">Download CV as PDF</a>
+        
+        <div class="cv-item">
+            <h3>Education</h3>
+            <p><strong>Degree in Computer Engineering (Student)</strong></p>
+            <p>FACULTY OF ENGINEERING UNAM, University City (2022 - Present)</p>
+            <p><strong>Languages:</strong> English B1 - EF SET</p>
+        </div>
+
+        <div class="cv-item">
+            <h3>Projects</h3>
+            <ul>
+                <li><strong>Ping Pong Video Game in Assembly Language (UNAM 2024):</strong> Developed using memory variables, ASCII code, and defining screen limits.</li>
+                <li><strong>C Language Program using .csv files (UNAM 2024):</strong> Developed a program that calculates the growth and total population of each state in Mexico based on INEGI data.</li>
+            </ul>
+        </div>
+
+        <div class="cv-item">
+            <h3>Courses</h3>
+            <ul>
+                <li>Coursera - Cybersecurity Foundations (Google)</li>
+                <li>CISCO - Introduction to Cybersecurity</li>
+                <li>CISCO - Networking Basics</li>
+                <li>Fortinet - Introduction to the Threat Landscape</li>
+                <li>Security Blue Team - Introduction to Digital Forensics</li>
+                <li>Security Blue Team - Introduction to Network Analysis</li>
+            </ul>
+        </div>
+
+        <div class="cv-item">
+            <h3>Skills</h3>
+            <p><strong>Hard skills:</strong></p>
+            <ul>
+                <li><strong>Operating Systems:</strong> Windows (user and administrator level), Linux (basic terminal commands, installation, file system navigation).</li>
+                <li><strong>Tools:</strong> Excel (Intermediate), Power BI (Basic), Basic hardware and software configuration.</li>
+                <li><strong>Basic Programming:</strong> Python, C, Pascal, Assembly.</li>
+            </ul>
+            <p><strong>Soft skills:</strong></p>
+            <ul>
+                <li>Teamwork, Adaptability, Tech Curiosity, Time Management.</li>
+            </ul>
+        </div>
+    </section>
+
+</body>
+</html>
